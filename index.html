@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Level Up, Pati ✨</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #c3a6ff, #f7c8ff);
+        color: #3a2c4f;
+        overflow-x: hidden;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 40px auto;
+        background: rgba(255,255,255,0.85);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        animation: pop 1.5s ease;
+    }
+
+    p {
+        line-height: 1.7;
+        margin-bottom: 15px;
+        animation: slideUp 1.5s ease;
+    }
+
+    .from {
+        margin-top: 30px;
+        text-align: right;
+        font-weight: 600;
+        animation: fadeIn 3s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(20px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pop {
+        0% { transform: scale(0.8); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* floating hearts */
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        color: rgba(255,255,255,0.7);
+        animation: floatUp 8s linear infinite;
+        font-size: 20px;
+    }
+
+    @keyframes floatUp {
+        from {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        to {
+            transform: translateY(-120vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/25/audio_9b43e7f7c4.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>🎉 Happy Level Up, Pati ✨</h1>
+
+    <p>
+    Hari ini level hidup Pati officially nambah satu.
+    Bukan cuma soal umur, tapi tentang semua hal yang udah Pati lewatin sejauh ini.
+    </p>
+
+    <p>
+    Hidup kadang ga selalu ramah,
+    ada hari capek, hari ribet, hari pengen diem aja.
+    Tapi Pati masih berdiri sampai hari ini,
+    dan itu sebenernya udah keren banget.
+    </p>
+
+    <p>
+    Makasih ya, Pati.
+    Makasih udah mau dengerin cerita Jara yang random,
+    yang kadang ga jelas,
+    tapi tetep Pati tanggepin.
+    Hal kecil, tapi berarti.
+    </p>
+
+    <p>
+    Jara ga mau janjiin apa-apa,
+    ga mau maksa arah juga.
+    Tapi semoga hal baik yang ada sekarang
+    bisa jadi memori yang hangat buat kita berdua.
+    </p>
+
+    <p>
+    Kalau suatu hari Pati lagi ovt tengah malem,
+    atau lagi capek sama pikiran sendiri,
+    semoga Pati inget…
+    masih ada doa dan harapan baik buat Pati  
+    <span style="font-size:0.9em;">(dari orang tua, keluarga, dan orang-orang yang peduli)</span>.
+    </p>
+
+    <p>
+    Stay kind, stay gentle.
+    World is already loud enough,
+    so please be soft to yourself.
+    </p>
+
+    <p class="from">
+    — dari Jara 🤍
+    </p>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '💜';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+
+    setInterval(createHeart, 600);
+</script>
+
+</body>
+  </html>
